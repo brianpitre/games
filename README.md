@@ -19,4 +19,4 @@ Progress is saved separately on the home screen and in Safari, so pick one and s
 
 One page and its pictures, with no build step. `index.html` is the street and its two links, `css/style.css` fits it to any screen, and `img/` holds the pictures. There's a wide drawing for a computer or a sideways tablet, and a tall one for a phone or an upright tablet.
 
-The pictures were drawn with [three.js](https://threejs.org), from the same signs, treats and people as the games. The fonts are Shrikhand and Nunito, from [Google Fonts](https://fonts.google.com).
+The pictures were drawn with [three.js](https://threejs.org), from the same signs, treats and people as the games. The font on the buttons is Nunito, from [Google Fonts](https://fonts.google.com).
