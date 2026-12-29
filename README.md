@@ -1,6 +1,6 @@
 # Izzy's Games
 
-**Play: https://brianpitre.github.io/izzys-games/**
+**Play: https://brianpitre.github.io/games/**
 
 Two shops next to each other on a little city street. Tap one to go in.
 

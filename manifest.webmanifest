@@ -1,7 +1,7 @@
 {
   "name": "Izzy’s Games",
   "short_name": "Izzy’s Games",
-  "start_url": "/izzys-games/",
+  "start_url": "/games/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#76C6F3",
