@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Izzy’s Games</title>
+<meta name="description" content="Two shops on one little city street: Izzy’s Ice Cream Shop and Izzy’s Donut Shop. Pick a shop and play.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#76C6F3">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Nunito:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=e2a9cbcd">
+</head>
+<body>
+
+<main id="street">
+  <i class="cloud one"></i><i class="cloud two"></i><i class="cloud three"></i>
+  <picture><source media="(min-aspect-ratio: 6/5)" srcset="img/city-wide.webp?v=0027d296"><img class="view" src="img/city-tall.webp?v=9f64006f" alt=""></picture>
+  <i class="cloud name"></i>
+  <picture><source media="(min-aspect-ratio: 6/5)" srcset="img/street-wide.webp?v=cdb2e4c9"><img class="view" src="img/street-tall.webp?v=a3776538" alt="A sunny city street with two shops side by side. The pink one has a giant ice cream cone on its roof, and the red one has a giant donut."></picture>
+
+  <h1><span>Izzy’s</span> <span>Games</span></h1>
+
+  <nav aria-label="Pick a shop">
+    <a id="ice" href="../izzys-ice-cream-shop/#games" aria-label="Play Izzy’s Ice Cream Shop"><i class="izzy"></i><b><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.200 3.400v13.200a1.300 1.300 0 0 0 2 1.100l10-6.600a1.300 1.300 0 0 0 0-2.200l-10-6.600a1.300 1.300 0 0 0-2 1.100z"/></svg>Play</b></a>
+    <a id="donut" href="../izzys-donut-shop/#games" aria-label="Play Izzy’s Donut Shop"><i class="izzy"></i><b><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.200 3.400v13.200a1.300 1.300 0 0 0 2 1.100l10-6.600a1.300 1.300 0 0 0 0-2.200l-10-6.600a1.300 1.300 0 0 0-2 1.100z"/></svg>Play</b></a>
+  </nav>
+</main>
+
+<script>
+  // walk up to the shop's door, then go in
+  const body = document.body;
+  for (const shop of document.querySelectorAll('nav a')) shop.addEventListener('click', e => {
+    if (body.className || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || new URL(shop.href).origin !== location.origin || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    e.preventDefault(); body.className = 'into-' + shop.id; setTimeout(() => { location.href = shop.href; }, 520);
+  });
+  addEventListener('pageshow', () => { body.className = ''; });
+</script>
+</body>
+</html>
